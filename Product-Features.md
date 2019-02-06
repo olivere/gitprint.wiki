@@ -1,3 +1,5 @@
+# Product Features
+
 Store allows merchants to add features to their products, both in a structured and unstructured form.
 
 ## Feature
